@@ -18,6 +18,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 SignalBus="*uid://cb364ojk02sfo"
+Global="*uid://bh6kh7b5ajp4u"
 
 [display]
 

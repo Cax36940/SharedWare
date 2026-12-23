@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://c83qmjmby404x"]
 
 [ext_resource type="Texture2D" uid="uid://wn4yssjms5v3" path="res://godot.svg" id="1_abqfp"]
+[ext_resource type="Script" uid="uid://dc04ok3qdb1ik" path="res://Levels/Level1/level_1.gd" id="1_m6x3u"]
+[ext_resource type="PackedScene" uid="uid://dwhq7qbm4mvjg" path="res://Levels/Level1/tranche_impot.tscn" id="2_575r3"]
 [ext_resource type="Script" uid="uid://45muycsco8vk" path="res://Levels/minigame_counter.gd" id="2_ptcm3"]
 
 [sub_resource type="Animation" id="Animation_bgabs"]
@@ -398,8 +400,11 @@ _data = {
 }
 
 [node name="Level1" type="Node" unique_id=824202979]
+script = ExtResource("1_m6x3u")
+minigames = Array[PackedScene]([ExtResource("2_575r3")])
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=121257059]
+layer = 2
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=2074946809]
 anchors_preset = 15

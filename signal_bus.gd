@@ -4,4 +4,4 @@ extends Node
 signal start_scene(scene : PackedScene)
 
 @warning_ignore("unused_signal")
-signal load_minigame(minigame_scene : PackedScene)
+signal update_minigame_counter(counter : int)

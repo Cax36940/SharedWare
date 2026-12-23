@@ -13,9 +13,7 @@ func load_scene(new_scene : PackedScene):
 	
 	transition_animation.play("show")
 	await transition_animation.animation_finished
-	for c in scene_container.get_children():
-		scene_container.remove_child(c)
-		c.queue_free()
+	Global.remove_all_children(scene_container)
 	var new_scene_instance : Node = new_scene.instantiate()
 	scene_container.add_child(new_scene_instance)
 	transition_animation.play("hide")

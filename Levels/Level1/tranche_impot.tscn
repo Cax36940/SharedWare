@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://dwhq7qbm4mvjg"]
+
+[ext_resource type="Script" uid="uid://dujktxn48qsyl" path="res://tranche_impot.gd" id="1_i3f2r"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m6x3u"]
+bg_color = Color(0.22745098, 0.22745098, 0.22745098, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 10.0
+expand_margin_right = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i3f2r"]
+bg_color = Color(0.19434929, 0.19434926, 0.19434926, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 10.0
+expand_margin_right = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0r1qh"]
+bg_color = Color(0.29219002, 0.29219005, 0.29219002, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 10.0
+expand_margin_right = 10.0
+
+[node name="TrancheImpot" type="Node" unique_id=2061983362]
+script = ExtResource("1_i3f2r")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=198032285]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.8175213, 0.8175213, 0.81752115, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=871323128]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=2043583561]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=510999042]
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(10, 0)
+theme_override_constants/separation = 29
+
+[node name="Button" type="Button" parent="CenterContainer/VBoxContainer/HBoxContainer" unique_id=923859529]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_m6x3u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_i3f2r")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0r1qh")
+text = "+"
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/HBoxContainer" unique_id=1611629086]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+text = "Nombre tranches d'impôts"
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer" unique_id=1349742175]
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 17
+
+[node name="ColorRect" type="ColorRect" parent="CenterContainer/VBoxContainer/MarginContainer" unique_id=680102377]
+custom_minimum_size = Vector2(1200, 100)
+layout_mode = 2
+
+[node name="SeparatorContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/MarginContainer" unique_id=1943526157]
+layout_mode = 2
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/HBoxContainer/Button" to="." method="_on_button_pressed"]
