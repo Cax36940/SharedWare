@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://rl5yqeaboumj"]
 
 [ext_resource type="Script" uid="uid://by2fnd08eerj5" path="res://load_scene_button.gd" id="1_23gxq"]
+[ext_resource type="PackedScene" uid="uid://c83qmjmby404x" path="res://Levels/Level1/level_1.tscn" id="2_6smk5"]
 
 [node name="SelectMenu" type="Control" unique_id=1250583302]
 layout_mode = 3
@@ -24,6 +25,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 text = "Level1"
 script = ExtResource("1_23gxq")
+scene_to_load = ExtResource("2_6smk5")
 metadata/_custom_type_script = "uid://by2fnd08eerj5"
 
 [node name="Button2" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=1125142833]
