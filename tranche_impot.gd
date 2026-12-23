@@ -8,6 +8,9 @@ var separator : ColorRect = ColorRect.new()
 var separator_width : float = 5.0
 var count : int = 5
 
+var timer : float = 5.0
+var is_ended : bool = false
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	separator.color = Color.BLACK
@@ -16,10 +19,25 @@ func _ready() -> void:
 	update_label()
 	update_separators()
 
+func _process(delta: float) -> void:
+	timer -= delta
+	if is_ended :
+		SignalBus.emit_signal("end_minigame")
+		set_process(false)
+	elif timer <= 0 :
+		is_ended = true
+		SignalBus.emit_signal("lose_life")
+		SignalBus.emit_signal("end_minigame")
+		set_process(false)
+
 func _on_button_pressed() -> void:
+	if is_ended:
+		return
 	count += 1
 	update_label()
 	update_separators()
+	if count == 14 :
+		is_ended = true
 
 func update_label():
 	label.text = str(count) + " tranches d'impôts"
