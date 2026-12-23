@@ -1,7 +1,11 @@
 [gd_scene format=3 uid="uid://c5rpgo3yl8gt"]
 
+[ext_resource type="Script" uid="uid://casgnkaboliqr" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://hu7hkobl5r66" path="res://main_menu.tscn" id="1_ig7tw"]
 
 [node name="Main" type="Node" unique_id=531141960]
+script = ExtResource("1_0xm2m")
 
-[node name="MainMenu" parent="." unique_id=1011936905 instance=ExtResource("1_ig7tw")]
+[node name="SceneContainer" type="Node" parent="." unique_id=1040067463]
+
+[node name="MainMenu" parent="SceneContainer" unique_id=1011936905 instance=ExtResource("1_ig7tw")]

@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://hu7hkobl5r66"]
 
+[ext_resource type="Script" uid="uid://by2fnd08eerj5" path="res://load_scene_button.gd" id="1_06t4h"]
+[ext_resource type="PackedScene" uid="uid://rl5yqeaboumj" path="res://select_menu.tscn" id="2_7vrkn"]
+
 [node name="MainMenu" type="Control" unique_id=1011936905]
 layout_mode = 3
 anchors_preset = 15
@@ -25,7 +28,10 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 64
 text = "SharedWare"
 
-[node name="Button" type="Button" parent="CanvasLayer/CenterContainer/VBoxContainer" unique_id=695012805]
+[node name="Button" type="Button" parent="CanvasLayer/CenterContainer/VBoxContainer" unique_id=937995339]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Play"
+script = ExtResource("1_06t4h")
+scene_to_load = ExtResource("2_7vrkn")
+metadata/_custom_type_script = "uid://by2fnd08eerj5"

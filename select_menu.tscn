@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://rl5yqeaboumj"]
+
+[ext_resource type="Script" uid="uid://by2fnd08eerj5" path="res://load_scene_button.gd" id="1_23gxq"]
+
+[node name="SelectMenu" type="Control" unique_id=1250583302]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=757793153]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer" unique_id=1797916806]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=1788798605]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Level1"
+script = ExtResource("1_23gxq")
+metadata/_custom_type_script = "uid://by2fnd08eerj5"
+
+[node name="Button2" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=1125142833]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Level2"
+script = ExtResource("1_23gxq")
+metadata/_custom_type_script = "uid://by2fnd08eerj5"
+
+[node name="Button3" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=1420451117]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Level3"
+script = ExtResource("1_23gxq")
+metadata/_custom_type_script = "uid://by2fnd08eerj5"
+
+[node name="Button4" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=824002237]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Level4"
+script = ExtResource("1_23gxq")
+metadata/_custom_type_script = "uid://by2fnd08eerj5"
+
+[node name="Button5" type="Button" parent="CanvasLayer/HBoxContainer" unique_id=147202635]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Level5"
+script = ExtResource("1_23gxq")
+metadata/_custom_type_script = "uid://by2fnd08eerj5"
