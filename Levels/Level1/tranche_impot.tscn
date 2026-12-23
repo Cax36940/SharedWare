@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dwhq7qbm4mvjg"]
 
-[ext_resource type="Script" uid="uid://dujktxn48qsyl" path="res://tranche_impot.gd" id="1_i3f2r"]
+[ext_resource type="Script" uid="uid://dujktxn48qsyl" path="res://Levels/Level1/tranche_impot.gd" id="1_i3f2r"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m6x3u"]
 bg_color = Color(0.22745098, 0.22745098, 0.22745098, 1)

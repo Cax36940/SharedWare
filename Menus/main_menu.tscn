@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://hu7hkobl5r66"]
 
-[ext_resource type="Script" uid="uid://by2fnd08eerj5" path="res://load_scene_button.gd" id="1_06t4h"]
-[ext_resource type="PackedScene" uid="uid://rl5yqeaboumj" path="res://select_menu.tscn" id="2_7vrkn"]
+[ext_resource type="Script" uid="uid://by2fnd08eerj5" path="res://Menus/load_scene_button.gd" id="1_06t4h"]
+[ext_resource type="PackedScene" uid="uid://rl5yqeaboumj" path="res://Menus/select_menu.tscn" id="2_7vrkn"]
 
 [node name="MainMenu" type="Control" unique_id=1011936905]
 layout_mode = 3

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://rl5yqeaboumj"]
 
-[ext_resource type="Script" uid="uid://by2fnd08eerj5" path="res://load_scene_button.gd" id="1_23gxq"]
+[ext_resource type="Script" uid="uid://by2fnd08eerj5" path="res://Menus/load_scene_button.gd" id="1_23gxq"]
 [ext_resource type="PackedScene" uid="uid://c83qmjmby404x" path="res://Levels/Level1/level_1.tscn" id="2_6smk5"]
 
 [node name="SelectMenu" type="Control" unique_id=1250583302]

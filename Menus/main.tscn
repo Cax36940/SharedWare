@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://c5rpgo3yl8gt"]
 
-[ext_resource type="Script" uid="uid://casgnkaboliqr" path="res://main.gd" id="1_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://hu7hkobl5r66" path="res://main_menu.tscn" id="1_ig7tw"]
-[ext_resource type="PackedScene" uid="uid://vehdnkx8i8o0" path="res://scene_transition.tscn" id="3_h2yge"]
+[ext_resource type="Script" uid="uid://casgnkaboliqr" path="res://Menus/main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://hu7hkobl5r66" path="res://Menus/main_menu.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://vehdnkx8i8o0" path="res://Menus/scene_transition.tscn" id="3_h2yge"]
 
 [node name="Main" type="Node" unique_id=531141960]
 script = ExtResource("1_0xm2m")

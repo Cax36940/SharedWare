@@ -221,7 +221,7 @@ grow_vertical = 2
 script = SubResource("GDScript_eo2u1")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1773548562]
-layer = 2
+layer = 3
 visible = false
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer" unique_id=310869335]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cpw1q3pp11gjg"]
 
-[ext_resource type="Script" uid="uid://up8tn6ejbsc8" path="res://bomb.gd" id="1_geua2"]
+[ext_resource type="Script" uid="uid://up8tn6ejbsc8" path="res://Levels/bomb.gd" id="1_geua2"]
 [ext_resource type="Texture2D" uid="uid://cfxv0otxsgvp0" path="res://icon.svg" id="2_np7ak"]
 [ext_resource type="Texture2D" uid="uid://wn4yssjms5v3" path="res://godot.svg" id="3_np7ak"]
 

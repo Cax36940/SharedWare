@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://rgf7b3mny7em"]
 
-[ext_resource type="Script" uid="uid://by2fnd08eerj5" path="res://load_scene_button.gd" id="1_jk1ee"]
+[ext_resource type="Script" uid="uid://by2fnd08eerj5" path="res://Menus/load_scene_button.gd" id="1_jk1ee"]
 
 [node name="LoadSceneButton" type="Button" unique_id=1643657330]
 offset_right = 8.0
