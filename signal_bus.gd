@@ -11,3 +11,6 @@ signal end_minigame()
 
 @warning_ignore("unused_signal")
 signal lose_life()
+
+@warning_ignore("unused_signal")
+signal bomb_timeout()

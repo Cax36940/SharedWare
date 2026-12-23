@@ -6,6 +6,7 @@ extends Node
 
 @export var minigames : Array[PackedScene] = [] 
 @export var boss_minigame : PackedScene = null
+var bomb_scene : PackedScene = load("res://Levels/bomb.tscn")
 
 var minigame_counter : int = 0
 
@@ -26,9 +27,12 @@ func load_next_minigame():
 		current_minigame = minigames[minigame_counter].instantiate()
 	else :
 		current_minigame = boss_minigame.instantiate()
-	
 	Global.remove_all_children(minigame_container)
 	minigame_container.add_child(current_minigame)
+	var timer = current_minigame.minigame_timer
+	var bomb : BombTimer = bomb_scene.instantiate()
+	bomb.total_timer = timer
+	minigame_container.add_child(bomb)
 	minigame_counter += 1
 
 func end_minigame():
