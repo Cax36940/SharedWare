@@ -12,3 +12,4 @@ script = ExtResource("1_0xm2m")
 [node name="MainMenu" parent="SceneContainer" unique_id=1011936905 instance=ExtResource("1_ig7tw")]
 
 [node name="SceneTransition" parent="." unique_id=1086271928 instance=ExtResource("3_h2yge")]
+script = null
