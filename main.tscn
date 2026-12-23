@@ -1,3 +1,7 @@
 [gd_scene format=3 uid="uid://c5rpgo3yl8gt"]
 
+[ext_resource type="PackedScene" uid="uid://hu7hkobl5r66" path="res://main_menu.tscn" id="1_ig7tw"]
+
 [node name="Main" type="Node" unique_id=531141960]
+
+[node name="MainMenu" parent="." unique_id=1011936905 instance=ExtResource("1_ig7tw")]
